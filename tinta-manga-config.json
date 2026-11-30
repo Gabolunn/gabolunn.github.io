@@ -10,7 +10,7 @@
   "premiumHintGapMinutes": 1440,
   "collections": [],
   "sources": {
-    "disabled": [],
+    "disabled": ["manhwaonline"],
     "order": [
       "mangadex",
       "manhwaweb",
