@@ -22,7 +22,7 @@
     ],
     "secondaryWaveSize": 2
   },
-  "freeLibraryLimit": 3,
+  "freeLibraryLimit": 5,
   "freeCategoryLimit": 1,
   "premiumOfferEveryChapters": 12,
   "premiumFollowOfferAt": 2,
