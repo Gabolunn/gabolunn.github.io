@@ -29,7 +29,7 @@
   "adUnlockMinutes": 120,
   "sale": {
     "id": "cyber-2026",
-    "endsAt": "2026-12-08T03:00:00Z",
+    "endsAt": "2026-12-15T03:00:00Z",
     "lifetimeWas": {
       "android": {
         "USD:19.99": 24.99,
