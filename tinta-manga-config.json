@@ -1,6 +1,6 @@
 {
   "interstitialEvery": 3,
-  "minVersionCode": 20522,
+  "minVersionCode": 20539,
   "pushNotifications": true,
   "freeChapters": 2,
   "dailyFreeChapters": 10,
